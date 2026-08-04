@@ -6,6 +6,7 @@ import Header from '@/layout/Header';
 import LoadingScreen from '@/components/HomeComponents/LoadingScreen';
 import HeroSection from '@/components/HomeComponents/HeroSection';
 import ServicesSection from '@/components/HomeComponents/ServicesSection';
+import PlansSection from '@/components/HomeComponents/PlansSection';
 import AboutSection from '@/components/HomeComponents/AboutSection';
 import TechStackSection from '@/components/HomeComponents/TechStackSection';
 import PortfolioSection from '@/components/HomeComponents/PortfolioSection';
@@ -47,6 +48,7 @@ export default function Home() {
             onViewServices={handleViewServices} 
           />
           <ServicesSection />
+          <PlansSection />
           <AboutSection />
           <TechStackSection />
           <PortfolioSection />

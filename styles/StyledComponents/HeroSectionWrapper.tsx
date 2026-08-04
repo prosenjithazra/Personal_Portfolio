@@ -1,5 +1,12 @@
-import styled from 'styled-components';
-import { Typography } from '@mui/material';
+"use client";
+import styled from "styled-components";
+import { Typography } from "@mui/material";
+import { Sekuya } from "next/font/google";
+
+const sekuya = Sekuya({
+  subsets: ["latin"],
+  weight: "400",
+});
 
 export const HeroContainer = styled.section`
   position: relative;
@@ -83,7 +90,11 @@ export const HeroHeading = styled.h1`
 `;
 
 export const GoldGradientText = styled.span`
-  background: linear-gradient(135deg, #ffffff 20%, ${(props: any) => props.theme.palette.secondary.light} 80%);
+  background: linear-gradient(
+    135deg,
+    #ffffff 20%,
+    ${(props: any) => props.theme.palette.secondary.light} 80%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-shadow: 0 0 30px rgba(184, 137, 0, 0.15);
@@ -130,15 +141,79 @@ export const InteractiveCanvasWrapper = styled.div`
 `;
 
 export const GlowingLogo = styled(Typography)`
-  font-family: var(--font-sora);
-  font-weight: 700;
-  color: ${(props: any) => props.theme.palette.text.primary};
-  display: flex;
+  font-family: ${sekuya.style.fontFamily} !important;
+  font-weight: 500;
+  color: #ffffff;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 12px;
+  min-height: 42px;
+  position: relative;
+  letter-spacing: 0;
+  line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
-  
+  text-shadow: 0 0 18px rgba(34, 211, 238, 0.18);
+  transition:
+    color 0.25s ease,
+    text-shadow 0.25s ease,
+    transform 0.25s ease;
+
+  &::before {
+    content: "";
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 50% 50%, #ffffff 0 2px, transparent 3px),
+      linear-gradient(135deg, rgba(34, 211, 238, 0.22), rgba(184, 137, 0, 0.18));
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow:
+      inset 0 0 0 1px rgba(34, 211, 238, 0.16),
+      0 0 18px rgba(34, 211, 238, 0.28),
+      0 0 28px rgba(184, 137, 0, 0.12);
+    position: relative;
+  }
+
+  &::after {
+    content: "";
+    width: 42px;
+    height: 16px;
+    border: 1.5px solid ${(props: any) => props.theme.palette.secondary.light};
+    border-left-color: transparent;
+    border-right-color: rgba(34, 211, 238, 0.78);
+    border-radius: 50%;
+    position: absolute;
+    transform: translateX(-4px) rotate(-24deg);
+    pointer-events: none;
+    box-shadow: 0 0 12px rgba(184, 137, 0, 0.2);
+  }
+
+  &:hover {
+    color: ${(props: any) => props.theme.palette.secondary.light};
+    text-shadow: 0 0 20px rgba(184, 137, 0, 0.28);
+    transform: translateY(-1px);
+  }
+
   span {
     color: ${(props: any) => props.theme.palette.secondary.light};
+  }
+
+  @media (max-width: 480px) {
+    gap: 9px;
+    min-height: 36px;
+    font-size: 18px;
+
+    &::before {
+      width: 30px;
+      height: 30px;
+      flex-basis: 30px;
+    }
+
+    &::after {
+      width: 37px;
+      height: 14px;
+    }
   }
 `;

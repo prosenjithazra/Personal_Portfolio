@@ -41,7 +41,7 @@ export default function Footer() {
           <FooterCol>
             <BrandInfo>
               <GlowingLogo variant="h5" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                NextGenora
+                NextGen Orbit
               </GlowingLogo>
               <BrandDesc>
                 Designing and engineering modern software systems optimized for speed, reliability, and scale.
@@ -82,7 +82,7 @@ export default function Footer() {
         </FooterGrid>
 
         <BottomBar>
-          <p>© {new Date().getFullYear()} NextGenora. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} NextGen Orbit. All rights reserved.</p>
           <Stack direction="row" spacing={1}>
             <IconButton size="small" style={{ color: 'rgba(255,255,255,0.6)' }}>
               <LinkedInIcon />

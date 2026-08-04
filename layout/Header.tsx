@@ -33,7 +33,7 @@ export default function Header() {
       }
 
       // Detect active section for mobile tab bar
-      const sections = ['home', 'services', 'portfolio', 'process', 'contact'];
+      const sections = ['home', 'services', 'plans', 'portfolio', 'process', 'contact'];
       let currentSection = 'home';
       
       for (const section of sections) {
@@ -78,13 +78,14 @@ export default function Header() {
               variant="h5" 
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             >
-              NextGenora
+              NextGen Orbit
             </GlowingLogo>
 
             {/* Desktop Navigation */}
             <NavMenu>
               <HeaderNavLink href="#home" onClick={(e) => handleNavClick(e, 'home')}>Home</HeaderNavLink>
               <HeaderNavLink href="#services" onClick={(e) => handleNavClick(e, 'services')}>Services</HeaderNavLink>
+              <HeaderNavLink href="#plans" onClick={(e) => handleNavClick(e, 'plans')}>Plans</HeaderNavLink>
               <HeaderNavLink href="#about" onClick={(e) => handleNavClick(e, 'about')}>About</HeaderNavLink>
               <HeaderNavLink href="#team" onClick={(e) => handleNavClick(e, 'team')}>Team</HeaderNavLink>
               <HeaderNavLink href="#tech" onClick={(e) => handleNavClick(e, 'tech')}>Tech Stack</HeaderNavLink>

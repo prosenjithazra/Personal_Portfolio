@@ -101,7 +101,7 @@ export default function AboutSection() {
             <SectionSub>Who We Are</SectionSub>
             <SectionTitle>Engineers Designing Future Tech Architectures</SectionTitle>
             <SectionDesc style={{ marginBottom: '20px' }}>
-              NextGenora is a premium, futuristic software development agency specializing in next-generation cloud architectures, bespoke mobile integrations, and high-performance WebGL/React applications.
+              NextGen Orbit is a premium, futuristic software development agency specializing in next-generation cloud architectures, bespoke mobile integrations, and high-performance WebGL/React applications.
             </SectionDesc>
             <SectionDesc>
               We believe code is an art form. By combining modular Next.js architectures, fluid GSAP timeline transitions, and Three.js physics canvases, we make interfaces feel alive and responsive.
